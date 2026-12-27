@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Makmal AR · INVENTOR X</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Versi dikunci: AR.js 3.4.7 memerlukan A-Frame 1.6.0 -->
+  <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+</head>
+<body class="makmal">
+  <div id="mula" class="card">
+    <h1>Makmal AR</h1>
+    <p>Sediakan <a href="marker.html" target="_blank" rel="noopener">marker Hiro</a> (dicetak atau pada skrin kedua).</p>
+    <p id="amaran-iframe" class="amaran" hidden>Kamera biasanya disekat di dalam halaman terbenam.
+      <a class="btn" href="ar.html" target="_blank" rel="noopener">Buka dalam tab baharu</a></p>
+    <p id="ralat" class="amaran" role="alert" hidden></p>
+    <button id="btn-mula" class="btn">📷 Mula AR</button>
+    <button id="btn-3d" class="btn kedua">🧊 Mod 3D tanpa kamera</button>
+    <a class="pautan" href="index.html#misi">← Kembali ke misi</a>
+  </div>
+
+  <div id="hud" hidden>
+    <p id="status" role="status"></p>
+    <button id="btn-tamat" class="btn kedua">✖ Tamat</button>
+  </div>
+
+  <div id="panel" hidden>
+    <p id="info">Ketik komponen pada meja atau pilih butang.</p>
+    <div id="butang-bahagian"></div>
+    <div id="zum" hidden>
+      <button class="btn kecil" data-zum="1.2">➕ Besarkan</button>
+      <button class="btn kecil" data-zum="0.8">➖ Kecilkan</button>
+    </div>
+  </div>
+
+  <div id="pentas"></div>
+
+  <script src="js/meja3d.js"></script>
+  <script src="js/ar.js"></script>
+</body>
+</html>

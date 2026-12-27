@@ -1,0 +1,13 @@
+.nota{font-size:.9rem;opacity:.85}
+.misi #panel{max-height:52vh;overflow-y:auto}
+.misi #panel.kecil{max-height:none}
+.misi #panel.kecil #isi{display:none}
+#isi{max-width:640px;margin:auto}
+#isi h2{font-size:1.1rem;margin:.4rem 0}
+#isi p{margin:.4rem 0}
+.pilihan{display:block;width:100%;margin:.4rem 0 0;text-align:left}
+.pemerhatian{background:rgba(34,211,238,.15);border-radius:8px;padding:.5rem}
+.betul{background:#14532d;border-radius:8px;padding:.5rem}
+.salah{background:#7f1d1d;border-radius:8px;padding:.5rem}
+.lencana{font-size:3rem}
+progress{width:100%;height:1rem;accent-color:#22d3ee}
